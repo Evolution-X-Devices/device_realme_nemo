@@ -1,33 +1,34 @@
 [
   {
     "repository"  : "vendor_realme_nemo",
-    "branch"      : "bka",
+    "branch"      : "cnb",
     "target_path" : "vendor/realme/nemo"
   },
   {
-    "repository"  : "hardware_mediatek",
-    "branch"      : "bka",
+    "repository"  : "LineageOS/android_hardware_mediatek",
+    "branch"      : "lineage-24.0",
+    "remote"      : "github-non-los",
     "target_path" : "hardware/mediatek"
   },
   {
     "repository"  : "kernel_realme_nemo",
-    "branch"      : "bka",
+    "branch"      : "cnb",
     "target_path" : "kernel/realme/nemo"
   },
   {
-    "repository"  : "Evolution-X-Devices/device_mediatek_sepolicy_vndr",
-    "branch"      : "bka-legacy",
+    "repository"  : "LineageOS/android_device_mediatek_sepolicy_vndr",
+    "branch"      : "lineage-24.0",
     "remote"      : "github-non-los",
     "target_path" : "device/mediatek/sepolicy_vndr"
   },
   {
     "repository"  : "hardware_dolby",
-    "branch"      : "bka",
+    "branch"      : "cnb-old",
     "target_path" : "hardware/dolby"
   },
   {
     "repository"  : "packages_apps_ViPER4AndroidFX",
-    "branch"      : "bka",
+    "branch"      : "cnb",
     "target_path" : "packages/apps/ViPER4AndroidFX"
   }
 ]
